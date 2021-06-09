@@ -1,0 +1,3 @@
+Welcome to the M2R-Julia-Sets wiki!
+
+This package was built for a 2<sup>nd</sup> year research project in mathematics. It provides capabilities to draw Mandelbrot and Julia sets for quadratic and cubic functions and their corresponding Newton maps. The package has 2 main uses: firstly as a Python package to build its capabilities into other programs, and secondly as a graphical user interface to examine the dynamics of these sets under changes in parameters.
