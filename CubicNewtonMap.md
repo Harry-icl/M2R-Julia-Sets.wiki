@@ -1,12 +1,12 @@
 ## Public
-#### `julia.QuadraticMap.__init__(c: float = None)`
-> The constructor for the class, represents a mapping z |-> z^2 + c.
+#### `julia.CubicNewtonMap.__init__(quadratic: julia.QuadraticMap)`
+> The constructor for the class, represents a Newton mapping for some f: z |-> z^3 - az + b.
 >### Parameters
->c: float
->>The term c in the quadratic map.
+>quadratic: julia.CubicMap
+>>The quadratic for which to find the Newton map.
 
 
-#### `julia.QuadraticMap.__call__(z: complex)`
+#### `julia.CubicNewtonMap.__call__(z: complex)`
 >Returns the value of the mapping evaluated at a point z.
 >### Parameters
 >z: complex
@@ -16,17 +16,7 @@
 >>The result of the mapping application.
 
 
-#### `julia.QuadraticMap.derivative(z: complex)`
->Returns the derivative at a given point z.
->### Parameters
->z: complex
->>The point at which to evaluate the derivative.
->### Returns
->f'(z): complex
->>The value of the derivative at the given point.
-
-
-#### `julia.QuadraticMap.draw_mandelbrot(res_x=600, res_y=600, iterations=200, x_range=(-3, 3), y_range=(-3, 3), z_max=3, multiprocessing=False, colormap=matplotlib.cm.cubehelix_r) -> PIL.Image.Image`
+#### `julia.CubicNewtonMap.draw_mandelbrot(res_x=600, res_y=600, iterations=200, x_range=(-3, 3), y_range=(-3, 3), z_max=3, multiprocessing=False, colormap=matplotlib.cm.cubehelix_r) -> PIL.Image.Image`
 >Draws a Mandelbrot set of the mapping with the specified resolution and range of x/y values.
 >### Parameters
 >res_x: int
@@ -57,7 +47,7 @@
 >>The image of the Mandelbrot set.
 
 
-#### `julia.QuadraticMap.draw_julia(res_x=600, res_y=600, iterations=200, x_range=(-3, 3), y_range=(-3, 3), z_max=3, multiprocessing=False, colormap=matplotlib.cm.cubehelix_r) -> PIL.Image.Image`
+#### `julia.CubicNewtonMap.draw_julia(res_x=600, res_y=600, iterations=200, x_range=(-3, 3), y_range=(-3, 3), z_max=3, multiprocessing=False, colormap=matplotlib.cm.cubehelix_r) -> PIL.Image.Image`
 >Draws a Julia set of the mapping with the specified parameters.
 >### Parameters
 >res_x: int
@@ -88,16 +78,4 @@
 >>The image of the Julia set.
 
 
-#### `julia.QuadraticMap.external_ray(theta, D=20, S=10, R=200, error=0.001) -> np.ndarray`
-
-
-#### `julia.QuadraticMap.bottcher(c, n=5) -> complex`
-
-
-#### `julia.QuadraticMap.potential(c, n=5) -> complex`
-
-
-#### `julia.QuadraticMap.calculate_equipotential(equipotential, res_x=600, res_y=600, x_range=(-3, 3), y_range=(-3, 3), n=5, tol=1e-6)`
-
-
-#### `julia.QuadraticMap.draw_equipotential(equipotential, res_x=600, res_y=600, x_range=(-3, 3), y_range=(-3, 3), n=5, tol=1e-6)`
+#### `julia.CubicNewtonMap.eqpots(res_x=600, res_y=600, x_range=(-3, 3), y_range=(-3, 3), levels=12, res_eqpot=1024, line_weight=1) -> PIL.Image.Image`
