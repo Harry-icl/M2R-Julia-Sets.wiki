@@ -1,4 +1,3 @@
-# GUI for M2R-Julia-Sets
 The interactive GUI plots the Mandelbrot set for a function alongside the Julia set. You can visualise either the quadratic or the cubic Mandelbrot and Julia sets.
 
 ## Usage
