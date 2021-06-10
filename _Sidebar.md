@@ -5,6 +5,7 @@
 - [[Drawing Julia sets]]
 - [[Drawing Julia sets for Newton mappings]]
 - [[Drawing external rays]]
+- [[Using multiprocessing]]
 - [[GUI]]
 ## Documentation
 - [`QuadraticMap`](QuadraticMap)
