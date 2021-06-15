@@ -4,7 +4,6 @@
 - [[Drawing a Mandelbrot set]]
 - [[Drawing Julia sets]]
 - [[Drawing Julia sets for Newton mappings]]
-- [[Drawing external rays]]
 - [[Using multiprocessing]]
 - [[GUI]]
 ## Documentation
