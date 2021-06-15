@@ -1,3 +1,12 @@
+## Attributes
+#### `julia.QuadraticMap.c`
+>The parameter 'c' in the quadratic function z^2 + c.
+
+
+#### `julia.QuadraticMap.roots`
+>The roots of the quadratic function z^2 + c.
+
+
 ## Public
 #### `julia.QuadraticMap.__init__(c: float = None)`
 > The constructor for the class, represents a mapping z |-> z^2 + c.
